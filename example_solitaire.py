@@ -67,7 +67,7 @@ episodes = [
 ]
 
 result = model.train_season(episodes)
-print(f"Season 1: {result["episodes"]} episodes, achievement score: {result["mean_achievement"]:.2f}")
+print(f"Season 1: {result['episodes']} episodes, achievement score: {result['mean_achievement']:.2f}")
 
 # Show the narrative gradient
 for room_id, room in model.rooms.items():
